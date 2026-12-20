@@ -1,0 +1,24 @@
+<!-- index.ejs -->
+
+<html>
+  <head>
+    <title>
+        <%= title %>
+    </title>
+</head>
+  <body>
+    <header><%= title %></header>
+    <ul>
+        <% for (const message of messages) { %>
+            <li>
+
+                <span><%= message.text %></span>
+                <span><%= message.user %></span>
+                <span><%= message.added %></span>
+                <br>
+
+            </li>
+        <% } %>
+    </ul>
+  </body>
+</html>
